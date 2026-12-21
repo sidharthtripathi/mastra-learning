@@ -1,0 +1,137 @@
+{
+  "version": 1,
+  "modules": {
+    "00": {
+      "outcome": "pass",
+      "level": 3,
+      "evidence": "evidence/00.md",
+      "note": "Guided DeepSeek call returned READY, explained credentials and inferred explicit fallback."
+    },
+    "01": {
+      "outcome": "pass",
+      "level": 3,
+      "evidence": "evidence/01.md",
+      "note": "Compared live instruction variants and explained model versus agent roles and step control."
+    },
+    "02": {
+      "outcome": "pass",
+      "level": 3,
+      "evidence": "evidence/02.md",
+      "note": "Validated local tool inputs and observed live tool selection, matching results and typed citations."
+    },
+    "03": {
+      "outcome": "pass",
+      "level": 3,
+      "evidence": "evidence/03.md",
+      "note": "Registered notesAgent, verified both lookups, observed CLI execution and explained Studio discovery."
+    },
+    "04": {
+      "outcome": "pass",
+      "level": 3,
+      "evidence": "evidence/04.md",
+      "note": "Observed live tool and text events, verified abort, distinguished reconnect from recovery with guidance."
+    },
+    "05": {
+      "outcome": "pass",
+      "level": 3,
+      "evidence": "evidence/05.md",
+      "note": "Verified restart, valid-ID isolation and local semantic recall. Compared four mechanisms. OM config type-checked only."
+    },
+    "06": {
+      "outcome": "partial",
+      "level": 3,
+      "evidence": "evidence/06.md",
+      "note": "Lab and replay verified. Learner chose the correct replay input. Automatic retry explanation unverified."
+    },
+    "07": {
+      "outcome": "partial",
+      "level": 0,
+      "evidence": "evidence/07.md",
+      "note": "Live demonstrations observed. Learner identified duplicate work and opted to move on before the edit and exit recall."
+    },
+    "08": {
+      "outcome": "pass",
+      "level": 3,
+      "evidence": "evidence/08.md",
+      "note": "Guided retrieval, grounded extract, reranking and scope tests observed. Learner designed queries and chunks. Tutor supplied citation wording."
+    },
+    "09": {
+      "outcome": "pass",
+      "level": 3,
+      "evidence": "evidence/09.md",
+      "note": "Guard verified in four mock cases. Explained marker removal risk and Code Mode orchestration. Native runner returned NoResultError."
+    },
+    "10": {
+      "outcome": "pass",
+      "level": 3,
+      "evidence": "evidence/10.md",
+      "note": "Scored retrieval regression and release gates, ran a live judge and tested multi-turn fixtures. Call count and gates guided."
+    },
+    "11": {
+      "outcome": "pass",
+      "level": 3,
+      "evidence": "evidence/11.md",
+      "note": "Local trace and regression checks verified. Learner chose read-only memory and explained tool result handoff."
+    },
+    "12": {
+      "outcome": "pending",
+      "level": 0,
+      "evidence": null,
+      "note": ""
+    },
+    "13": {
+      "outcome": "pending",
+      "level": 0,
+      "evidence": null,
+      "note": ""
+    },
+    "14": {
+      "outcome": "pending",
+      "level": 0,
+      "evidence": null,
+      "note": ""
+    },
+    "15": {
+      "outcome": "pending",
+      "level": 0,
+      "evidence": null,
+      "note": ""
+    },
+    "16": {
+      "outcome": "pending",
+      "level": 0,
+      "evidence": null,
+      "note": ""
+    },
+    "17": {
+      "outcome": "pending",
+      "level": 0,
+      "evidence": null,
+      "note": ""
+    },
+    "18": {
+      "outcome": "pending",
+      "level": 0,
+      "evidence": null,
+      "note": ""
+    },
+    "19": {
+      "outcome": "pending",
+      "level": 0,
+      "evidence": null,
+      "note": ""
+    },
+    "20": {
+      "outcome": "pending",
+      "level": 0,
+      "evidence": null,
+      "note": ""
+    },
+    "21": {
+      "outcome": "pending",
+      "level": 0,
+      "evidence": null,
+      "note": ""
+    }
+  }
+}

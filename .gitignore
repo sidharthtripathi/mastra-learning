@@ -1,0 +1,13 @@
+app/node_modules/
+node_modules/
+.env
+.env.*
+!.env.example
+app/.mastra/
+app/dist/
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+references/cache/
+__pycache__/

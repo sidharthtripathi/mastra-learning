@@ -1,0 +1,19 @@
+{
+  "skills": {
+    "mastra": {
+      "commit": "5d713325d394fd3c8014ae5c3d1b47c4483e470a",
+      "computedHash": "cba5ec6cb0ad7a21f4874fdec7e4b3e707fb7acd5a086a18ca1163f9217f113a",
+      "skillPath": "skills/mastra/SKILL.md",
+      "source": "mastra-ai/skills",
+      "sourceType": "github"
+    },
+    "socratic-tutor": {
+      "commit": "45a7e47ad18b692e0df94df5619bc38b482f3d51",
+      "computedHash": "a472e23a8edf96c9a28b6e4ddb07ccab849a223231b05068dd9d276991776fc4",
+      "skillPath": "socratic-tutor/SKILL.md",
+      "source": "janestreet/agent_skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

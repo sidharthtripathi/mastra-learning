@@ -1,0 +1,374 @@
+[
+  {
+    "id": "00",
+    "title": "Preflight and baseline",
+    "minutes": 20,
+    "stage": 0,
+    "refs": [
+      "https://mastra.ai/docs.md",
+      "https://mastra.ai/docs/develop.md",
+      "https://mastra.ai/reference/build-with-ai.md",
+      "https://mastra.ai/models.md",
+      "https://mastra.ai/models/environment-variables.md"
+    ],
+    "scope": "Project layout, models, provider routing, environment, CLI; no cloud deployment.",
+    "lab": "Create app/ using current documented setup; choose one affordable available model; install/pin packages, run one model call, keep .env ignored. Set up scripts and local storage only as needed. Record Node, package versions and provider without secrets.",
+    "gate": "Show real response or explicit credential blocker; learner explains model credentials versus Codex subscription."
+  },
+  {
+    "id": "01",
+    "title": "Models, agents and execution",
+    "minutes": 20,
+    "stage": 1,
+    "refs": [
+      "https://mastra.ai/docs/agents/overview.md",
+      "https://mastra.ai/models/providers.md",
+      "https://mastra.ai/docs/guides/agent-lifecycle.md"
+    ],
+    "scope": "Agent configuration, instructions, model selection, generation, step limits, lifecycle.",
+    "lab": "Create a minimal research assistant with instructions and no tools. Compare two instruction variants on the same prompt; observe generate result and usage.",
+    "gate": "Predict then explain which parts are model versus agent; show two real outputs."
+  },
+  {
+    "id": "02",
+    "title": "Tools and structured outputs",
+    "minutes": 25,
+    "stage": 1,
+    "refs": [
+      "https://mastra.ai/docs/agents/tools.md",
+      "https://mastra.ai/docs/agents/structured-output.md"
+    ],
+    "scope": "Tools, function calling, schemas, validation, tool context/errors, structured outputs.",
+    "lab": "Add a local search-notes tool with Zod schema, safe deterministic fixtures and one error case; return a typed answer containing source IDs. Run a direct tool test and an agent-driven call.",
+    "gate": "Explain tool selection vs execution and schema validation; inspect actual call/result and invalid input."
+  },
+  {
+    "id": "03",
+    "title": "Mastra instance, storage and local Studio",
+    "minutes": 15,
+    "stage": 1,
+    "refs": [
+      "https://mastra.ai/docs/develop.md",
+      "https://mastra.ai/docs/storage.md",
+      "https://mastra.ai/docs/studio/overview.md",
+      "https://mastra.ai/docs/server/request-context.md"
+    ],
+    "scope": "Registry, configuration, local persistence, request context, local debugging; no hosted account.",
+    "lab": "Register the agent and tool as applicable, configure local storage, retrieve agent via the Mastra instance; run through CLI or Studio once.",
+    "gate": "Explain why registration differs from constructing an Agent; show registered execution."
+  },
+  {
+    "id": "04",
+    "title": "Streaming and cancellation",
+    "minutes": 20,
+    "stage": 1,
+    "refs": [
+      "https://mastra.ai/docs/guides/streaming.md",
+      "https://mastra.ai/docs/agents/resumable-streams.md"
+    ],
+    "scope": "Streaming protocols, events, errors, cancellation, resumable streams.",
+    "lab": "Stream text and tool-related events to terminal; collect final result and test abort or reconnect using supported APIs.",
+    "gate": "Show stream output and identify final answer vs intermediate events; explain cancellation versus durable recovery."
+  },
+  {
+    "id": "05",
+    "title": "Memory, context and storage isolation",
+    "minutes": 30,
+    "stage": 1,
+    "refs": [
+      "https://mastra.ai/docs/memory/overview.md",
+      "https://mastra.ai/docs/memory/message-history.md",
+      "https://mastra.ai/docs/memory/working-memory.md",
+      "https://mastra.ai/docs/memory/semantic-recall.md",
+      "https://mastra.ai/docs/memory/observational-memory.md",
+      "https://mastra.ai/docs/memory/multi-user-threads.md",
+      "https://mastra.ai/docs/memory/memory-processors.md",
+      "https://mastra.ai/docs/guides/testing-stateful-agents.md",
+      "https://mastra.ai/docs/guides/context-engineering.md"
+    ],
+    "scope": "Thread/resource state, token budget, summarization/OM, semantic recall and access boundaries.",
+    "lab": "Add persistent conversation memory; restart process, recover a thread, compare separate user/resource and thread IDs; update working memory; exercise semantic recall if embeddings available and inspect observational memory configuration.",
+    "gate": "Show restart persistence and isolation; explain differences between history, working, semantic and observational memory. Label unavailable embedding/OM runs unverified."
+  },
+  {
+    "id": "06",
+    "title": "Workflows and deterministic orchestration",
+    "minutes": 30,
+    "stage": 1,
+    "refs": [
+      "https://mastra.ai/docs/workflows/overview.md",
+      "https://mastra.ai/docs/workflows/workflow-state.md",
+      "https://mastra.ai/docs/workflows/control-flow.md",
+      "https://mastra.ai/docs/workflows/agents-and-tools.md",
+      "https://mastra.ai/docs/workflows/error-handling.md",
+      "https://mastra.ai/docs/workflows/dynamic-workflows.md",
+      "https://mastra.ai/docs/workflows/snapshots.md",
+      "https://mastra.ai/docs/workflows/time-travel.md"
+    ],
+    "scope": "Steps, composition, branches, loops, concurrency, dynamic workflows, errors, snapshots, time travel (demo or inspect).",
+    "lab": "Turn research into typed gather \u2192 synthesize \u2192 validate steps; exercise branching, parallel gather and a failure; inspect workflow state/snapshot. Add a bounded retry or loop as documented.",
+    "gate": "Run success and failure cases; explain when workflow beats a free-form agent, state vs output and retry behavior."
+  },
+  {
+    "id": "07",
+    "title": "Multi-agent coordination",
+    "minutes": 25,
+    "stage": 1,
+    "refs": [
+      "https://mastra.ai/docs/subagents.md",
+      "https://mastra.ai/docs/guides/multi-agent-systems.md",
+      "https://mastra.ai/docs/workflows/agents-and-tools.md"
+    ],
+    "scope": "Supervisors, handoffs, independent/council patterns, multi-agent evaluation and coordination.",
+    "lab": "Create researcher and verifier; use a supervisor/delegation pattern; compare with single agent on same fixture. Exercise parallel independent work where practical.",
+    "gate": "Trace two roles and explain delegation vs workflows, shared state, cost and duplicate work."
+  },
+  {
+    "id": "08",
+    "title": "Knowledge, embeddings and RAG",
+    "minutes": 30,
+    "stage": 1,
+    "refs": [
+      "https://mastra.ai/docs/knowledge/overview.md",
+      "https://mastra.ai/docs/knowledge/load-your-content.md",
+      "https://mastra.ai/docs/knowledge/agents-and-tools.md",
+      "https://mastra.ai/docs/knowledge/scopes-and-access.md",
+      "https://mastra.ai/docs/knowledge/search.md",
+      "https://mastra.ai/docs/knowledge/pinned-context.md",
+      "https://mastra.ai/docs/knowledge/sequences.md",
+      "https://mastra.ai/reference/rag/overview.md",
+      "https://mastra.ai/reference/rag/chunking-and-embedding.md",
+      "https://mastra.ai/reference/rag/retrieval.md",
+      "https://mastra.ai/reference/rag/vector-databases.md",
+      "https://mastra.ai/models/embeddings.md"
+    ],
+    "scope": "Knowledge, lexical/semantic search, retrieval, vector store, scopes, citations, injection risk.",
+    "lab": "Ingest 3 small local documents, retrieve relevant source IDs and answer a question grounded in them; try irrelevant query and out-of-scope document. Try embedding/vector pipeline if configured; otherwise explicit retrieval-only coverage.",
+    "gate": "Show retrieved chunks/source IDs and access test; explain chunking, embedding, similarity, reranking, pinned context, and Knowledge vs low-level RAG."
+  },
+  {
+    "id": "09",
+    "title": "Processors, guardrails and code mode",
+    "minutes": 20,
+    "stage": 1,
+    "refs": [
+      "https://mastra.ai/docs/agents/processors.md",
+      "https://mastra.ai/docs/agents/guardrails.md",
+      "https://mastra.ai/docs/agents/code-mode.md",
+      "https://mastra.ai/docs/agents/code-mode-psychoscript.md"
+    ],
+    "scope": "Input/output processing, guardrails, context transformation, code mode awareness.",
+    "lab": "Add one input or output processor with a deterministic constraint; test a passing and rejected case. Inspect code mode and identify when it is useful; use a safe trivial example only if supported without extra infra.",
+    "gate": "Show guarded and unguarded difference; explain hooks, trust boundaries and why filtering alone is insufficient."
+  },
+  {
+    "id": "10",
+    "title": "Evals and regression checks",
+    "minutes": 25,
+    "stage": 1,
+    "refs": [
+      "https://mastra.ai/docs/evals/overview.md",
+      "https://mastra.ai/docs/evals/built-in-scorers.md",
+      "https://mastra.ai/docs/evals/custom-scorers.md",
+      "https://mastra.ai/docs/evals/datasets.md",
+      "https://mastra.ai/docs/evals/experiments.md",
+      "https://mastra.ai/docs/evals/gates-and-verdicts.md",
+      "https://mastra.ai/docs/evals/quick-checks.md",
+      "https://mastra.ai/docs/guides/build-an-eval-loop.md",
+      "https://mastra.ai/docs/evals/vitest-integration.md",
+      "https://mastra.ai/docs/evals/multi-turn.md",
+      "https://mastra.ai/docs/evals/running-in-ci.md"
+    ],
+    "scope": "Scorers, datasets, experiments, CI, multi-turn evaluation, verdict gates.",
+    "lab": "Create 3\u20135 fixed cases with expected evidence; implement rule-based scorer, try a judge if budget permits; change prompt/tool and rerun; show pass/fail threshold.",
+    "gate": "Show scored baseline and regression; explain deterministic vs model judge, dataset and online/offline scores."
+  },
+  {
+    "id": "11",
+    "title": "Observability and stage 1 integration",
+    "minutes": 20,
+    "stage": 1,
+    "refs": [
+      "https://mastra.ai/docs/observability/overview.md",
+      "https://mastra.ai/docs/observability/tracing/overview.md",
+      "https://mastra.ai/docs/observability/logging.md",
+      "https://mastra.ai/docs/observability/metrics/overview.md",
+      "https://mastra.ai/docs/observability/feedback.md",
+      "https://mastra.ai/docs/studio/observability.md"
+    ],
+    "scope": "Local observability, trace hierarchy, exporting concepts, no hosted observability.",
+    "lab": "Trace one end-to-end research run locally, locate spans, error, tokens or latency. Run stage 1 regression checks.",
+    "gate": "Explain trace vs log vs metric vs eval; learner demonstrates core agent/tool/memory/workflow flow."
+  },
+  {
+    "id": "12",
+    "title": "Lifecycle and bounded execution",
+    "minutes": 20,
+    "stage": 2,
+    "refs": [
+      "https://mastra.ai/docs/guides/agent-lifecycle.md",
+      "https://mastra.ai/docs/harness/overview.md",
+      "https://mastra.ai/docs/agents/overview.md",
+      "https://mastra.ai/docs/guides/context-engineering.md"
+    ],
+    "scope": "Loop, execution limits, errors, context compaction, external state.",
+    "lab": "Instrument a bounded tool loop with max steps/time and a known error; demonstrate safe stopping. Compare agent run, session, workflow run, task and goal.",
+    "gate": "Identify lifecycle checkpoints and show stopping conditions."
+  },
+  {
+    "id": "13",
+    "title": "Workspaces, filesystem and sandbox",
+    "minutes": 25,
+    "stage": 2,
+    "refs": [
+      "https://mastra.ai/docs/sandbox/overview.md",
+      "https://mastra.ai/docs/sandbox/filesystem.md",
+      "https://mastra.ai/docs/sandbox/search.md",
+      "https://mastra.ai/docs/sandbox/computer.md",
+      "https://mastra.ai/docs/sandbox/lsp.md",
+      "https://mastra.ai/docs/browser.md"
+    ],
+    "scope": "Filesystem, shell, search, workspace lifecycle, browser/computer/LSP awareness.",
+    "lab": "Give agent restricted access to a temporary fixture directory and test allowed file read/write plus rejected out-of-scope path. If supported, run safe shell command in isolated environment. Browser/computer/LSP overview only unless already available.",
+    "gate": "Show boundary test; explain workspace vs sandbox, isolation and permissions."
+  },
+  {
+    "id": "14",
+    "title": "Skills, MCP and other connections",
+    "minutes": 25,
+    "stage": 2,
+    "refs": [
+      "https://mastra.ai/docs/skills.md",
+      "https://mastra.ai/docs/sandbox/skills.md",
+      "https://mastra.ai/docs/connections/overview.md",
+      "https://mastra.ai/docs/connections/mcp.md",
+      "https://mastra.ai/docs/guides/mcp-authentication-authorization.md",
+      "https://mastra.ai/docs/connections/a2a.md",
+      "https://mastra.ai/docs/connections/acp.md",
+      "https://mastra.ai/docs/connections/sdk-agents.md"
+    ],
+    "scope": "Agent skills, MCP, resource/prompt awareness, security and protocol interoperability; A2A/ACP awareness.",
+    "lab": "Create a simple reusable skill and connect a minimal local read-only MCP tool server (no external credentials); call it from agent. Contrast native tools with MCP.",
+    "gate": "Show actual invocation and explain skill discovery, client/server boundary, A2A/ACP vs MCP."
+  },
+  {
+    "id": "15",
+    "title": "Agent Controller, sessions, modes and events",
+    "minutes": 30,
+    "stage": 2,
+    "refs": [
+      "https://mastra.ai/docs/harness/agent-controller.md",
+      "https://mastra.ai/docs/harness/overview.md"
+    ],
+    "scope": "Controller, sessions, model switching, modes, event stream, thread branching awareness.",
+    "lab": "Wrap existing agent in current AgentController API; create session, send a turn, observe events, resume session; add two modes with distinct instructions or allowed tools if supported.",
+    "gate": "Show session restore and mode behavior; explain Controller vs Agent and thread vs session."
+  },
+  {
+    "id": "16",
+    "title": "Goals, task tracking and delegation",
+    "minutes": 25,
+    "stage": 2,
+    "refs": [
+      "https://mastra.ai/docs/harness/goals.md",
+      "https://mastra.ai/docs/harness/background-tasks.md",
+      "https://mastra.ai/docs/subagents.md",
+      "https://mastra.ai/docs/harness/agent-controller.md",
+      "https://mastra.ai/docs/guides/multi-agent-systems.md"
+    ],
+    "scope": "Goal loops, planning, task state, delegation, shared artifacts, bounded autonomy.",
+    "lab": "Give a bounded research objective and explicit success criteria; track task IDs/status and delegate a verifier; demonstrate incomplete vs completed goal and one failed subtask. Use documented native primitives where supported, otherwise clearly label custom task state.",
+    "gate": "Show task state and evidence; explain plan vs goal vs task and how duplicate work/agent drift are avoided."
+  },
+  {
+    "id": "17",
+    "title": "Human-in-the-loop and access control",
+    "minutes": 20,
+    "stage": 2,
+    "refs": [
+      "https://mastra.ai/docs/agents/human-in-the-loop.md",
+      "https://mastra.ai/docs/workflows/human-in-the-loop.md",
+      "https://mastra.ai/docs/workflows/suspend-and-resume.md",
+      "https://mastra.ai/docs/auth/overview.md",
+      "https://mastra.ai/docs/guides/authentication-identity.md",
+      "https://mastra.ai/docs/harness/agent-controller.md"
+    ],
+    "scope": "Approvals, suspension, request identity, resource permissions, least privilege.",
+    "lab": "Require approval for writing a final report; test deny, approve and resume; prevent tool from accessing another user\u2019s data.",
+    "gate": "Demonstrate actual approval or explicit workflow suspend, and denied access; explain authorization separate from model instructions."
+  },
+  {
+    "id": "18",
+    "title": "Durability, snapshots and recovery",
+    "minutes": 30,
+    "stage": 2,
+    "refs": [
+      "https://mastra.ai/docs/harness/durable-agents.md",
+      "https://mastra.ai/docs/workflows/snapshots.md",
+      "https://mastra.ai/docs/workflows/suspend-and-resume.md",
+      "https://mastra.ai/docs/workflows/error-handling.md",
+      "https://mastra.ai/docs/workflows/time-travel.md",
+      "https://mastra.ai/docs/storage.md",
+      "https://mastra.ai/docs/agents/resumable-streams.md"
+    ],
+    "scope": "Recovery, storage, checkpoints, retries, execution ownership, graceful shutdown.",
+    "lab": "Run a persistent task with checkpoint, intentionally stop/restart process or exercise supported recovery; make output operation idempotent; inspect status. If durable engine unavailable, show workflow recovery and label durable agent unverified.",
+    "gate": "Show saved state, resumed run and no duplicate output; explain stream resume vs durable execution vs idempotency."
+  },
+  {
+    "id": "19",
+    "title": "Schedules, background tasks, signals and workers",
+    "minutes": 30,
+    "stage": 2,
+    "refs": [
+      "https://mastra.ai/docs/harness/schedules.md",
+      "https://mastra.ai/docs/harness/background-tasks.md",
+      "https://mastra.ai/docs/workflows/scheduled-workflows.md",
+      "https://mastra.ai/docs/signals/overview.md",
+      "https://mastra.ai/docs/signals/sending-signals.md",
+      "https://mastra.ai/docs/signals/notifications.md",
+      "https://mastra.ai/docs/signals/state-signals.md",
+      "https://mastra.ai/docs/signals/running-across-processes.md",
+      "https://mastra.ai/docs/deployment/workers.md",
+      "https://mastra.ai/docs/deployment/workflow-runners.md",
+      "https://mastra.ai/docs/server/pubsub.md"
+    ],
+    "scope": "Schedules, background execution, signaling, notifications, pubsub, worker/queue architecture.",
+    "lab": "Schedule a one-shot local task or short bounded recurrence, observe run status and completion signal; stop schedule. Simulate retry/duplicate trigger and distinguish scheduler from worker. No actual external messages.",
+    "gate": "Show trigger and result evidence; explain queues, worker process, persistence and notification delivery; record cross-process-only concepts if local setup cannot verify."
+  },
+  {
+    "id": "20",
+    "title": "Application interfaces and remaining core surfaces",
+    "minutes": 15,
+    "stage": 2,
+    "refs": [
+      "https://mastra.ai/docs/server/overview.md",
+      "https://mastra.ai/docs/server/mastra-client.md",
+      "https://mastra.ai/docs/server/server-adapters.md",
+      "https://mastra.ai/docs/channels.md",
+      "https://mastra.ai/docs/classifier.md",
+      "https://mastra.ai/docs/deployment/overview.md",
+      "https://mastra.ai/docs/auth/overview.md",
+      "https://mastra.ai/reference.md"
+    ],
+    "scope": "Local API, client, adapters, channels, classifier, voice, file-based agents/editor awareness; no external deployment.",
+    "lab": "Expose one local agent endpoint or use existing built-in server; inspect client, channel, classifier, voice, editor and deployment index surfaces without building integrations.",
+    "gate": "Show local call or CLI equivalent; explain interface vs agent vs host; record overview-only areas."
+  },
+  {
+    "id": "21",
+    "title": "Capstone and final assessment",
+    "minutes": 30,
+    "stage": 2,
+    "refs": [
+      "https://mastra.ai/docs/harness/overview.md",
+      "https://mastra.ai/docs/guides/multi-agent-systems.md",
+      "https://mastra.ai/docs/guides/build-an-eval-loop.md",
+      "https://mastra.ai/blog/building-a-coding-agent"
+    ],
+    "scope": "Integration and gap audit; coding-agent guide as reference, not a third-stage implementation.",
+    "lab": "From clean restart, run bounded research task \u2192 retrieval \u2192 specialist/verifier \u2192 approval \u2192 report in safe workspace \u2192 trace/eval. Re-run failed case, show persisted state, review earlier concepts with closed notes.",
+    "gate": "Record each demonstrated feature, failures, unverified work, independent explanations and final coverage/mastery counts; do not declare mastery by mere completion."
+  }
+]

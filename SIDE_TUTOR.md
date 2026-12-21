@@ -1,0 +1,2 @@
+# Separate side-question conversation
+Run a new Codex session from a separate directory (outside this repo), or use project-scoped side_tutor for a short answer. Paste the side question plus this instruction: Teach me only the specific side question using Socratic questioning if needed. Use official sources for current technical APIs. Do not change the Mastra learning repo, curriculum, progress, or application; do not introduce another curriculum. Finish with a concise answer I can carry back. This is not the main learning session.
