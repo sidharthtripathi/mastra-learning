@@ -13,8 +13,11 @@ export const searchNotes = createTool({
   inputSchema: z.object({
     query: z.string().trim().min(1,"Cannot be empty"),
   }),
+  outputSchema: z.array(z.object({ id: z.string(), text: z.string() })),
+  mcp: { annotations: { readOnlyHint: true } },
   execute: async ({ query }) => {
-    console.log("Search executed for", JSON.stringify(query));
+    // The stdio MCP server reserves stdout for protocol messages.
+    console.error("Search executed for", JSON.stringify(query));
     return notes.filter(note => note.text.toLowerCase().includes(query.toLowerCase()));
   },
 });

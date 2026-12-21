@@ -74,22 +74,22 @@
       "note": "Local trace and regression checks verified. Learner chose read-only memory and explained tool result handoff."
     },
     "12": {
-      "outcome": "pending",
-      "level": 0,
-      "evidence": null,
-      "note": ""
+      "outcome": "pass",
+      "level": 3,
+      "evidence": "evidence/12.md",
+      "note": "Verified step and time limits, cancellation, tool errors and live retrieval. Learner proposed external progress and trace checks. Review retry scope in 18."
     },
     "13": {
-      "outcome": "pending",
-      "level": 0,
-      "evidence": null,
-      "note": ""
+      "outcome": "pass",
+      "level": 3,
+      "evidence": "evidence/13.md",
+      "note": "Verified file boundaries, scoped writes, search and isolated shell. Learner selected authenticated workspaces and persistent report storage with guidance."
     },
     "14": {
-      "outcome": "pending",
-      "level": 0,
-      "evidence": null,
-      "note": ""
+      "outcome": "pass",
+      "level": 3,
+      "evidence": "evidence/14.md",
+      "note": "Verified skill loading, native and MCP lookups and citations. Learner explained catalog freshness and chose A2A for remote agent work. Review ACP in 21."
     },
     "15": {
       "outcome": "pending",
