@@ -18,6 +18,10 @@ If a skill is already installed, don't reinstall. Confirm Codex sees both; if it
 ## Resume
 Open the repo root in a fresh Codex session and say `Resume from state/resume.md using AGENTS.md. Run progress status; do not restart the course.` Use the same files after compaction. No dependence on a single conversation.
 
+Read AGENTS.md and state/resume.md.
+Recover my progress and continue from where we left off.
+
+
 ## Docs
 `python3 scripts/fetch_docs.py 05` downloads module 05 official references to `references/cache/`; `all` fetches all unique pages (optional; don't stuff them into the model context). The bundle ships URLs and fetch script, not downloaded docs. Some links may change; on failure use the official index. Blog links may be HTML and are recorded as links only. `reference/build-with-ai` explains package-embedded docs.
 
