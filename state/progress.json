@@ -92,10 +92,10 @@
       "note": "Verified skill loading, native and MCP lookups and citations. Learner explained catalog freshness and chose A2A for remote agent work. Review ACP in 21."
     },
     "15": {
-      "outcome": "pending",
-      "level": 0,
-      "evidence": null,
-      "note": ""
+      "outcome": "pass",
+      "level": 3,
+      "evidence": "evidence/15.md",
+      "note": "Observed live Explain and Quiz, events and restored thread. Guided session state recall, review in 18."
     },
     "16": {
       "outcome": "pending",

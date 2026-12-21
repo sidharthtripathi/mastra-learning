@@ -1,4 +1,5 @@
 # Session metadata
+- 15 guided 3/5. Learner supplied Quiz behavior, recalled controller capabilities and recognized run completion and inclusive branching. Review live state vs durable thread in 18 after confusion over session ID. See evidence/15.md.
 - Diagnostic complete. Initial map shown at setup. No levels raised on single checks.
 - Q3 (independent). Identified false completion if writes are reversed, proposed one atomic transaction, distinguished repeated generation from duplicate data. Questioned why duplicate rows would arise. Check insert versus unique task key later.
 - Q2 (independent, correct). Learner chose code to detect repeated links or media using metadata before passing sources to the model, to avoid redundant context and token use. No implementation tested.
